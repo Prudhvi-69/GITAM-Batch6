@@ -1,0 +1,190 @@
+25736018 = 32
+
+32 = 3+2 = 5
+
+46832 / 11 
+
+4+6+8+3+2 = 2+3 = 5
+
+121/11 = 11 , 0
+1+2+1 = 4 
+
+
+
+
+
+int num;
+scanf("%d",&num);
+int res = num % 9 ;
+
+if (res == 0)
+	printf(" 9 ");
+else
+	printf(" %d ",res);
+
+
+7
+2
+4
+
+
+1 2 3 4 5 
+   1 2 3 4
+      1 2 3
+         1 2
+            1
+
+
+
+
+
+
+
+num = 444 
+len = 3 
+digit = 444%10 = 4
+new = 0
+while(len--) // 3 2 1 0
+	new = new * 10 + 1;  // 1,11,111
+ 
+if( num / digit == new )  // 444 / 4 == 111 
+	print "same"
+else 
+	print "notSame"
+
+
+
+
+for(int i = 1 ; i<= 3 ; i++)
+{
+	for(int j = 1 ; j<=3 ; j++)
+	{
+		printf(" %d ", j);
+	}
+	printf("\n");
+}
+
+
+
+
+
+
+
+
+
+
+int i=0;
+while(i<=3)
+{
+	int j=0;
+	while( j<=3)
+	{
+		printf(" %d ", j);
+		j++;
+	}
+	i++;
+	printf("\n");
+}
+
+
+
+4
+
+
+
+
+A B C D E 
+
+if else if ladder 
+
+
+
+
+
+
+
+
+int x = 120;
+
+printf(" %d ",x);
+printf(" %c ",x);
+
+char x = 'E';
+printf(" %c ", x);
+printf(" %d ", x);
+
+ASCII : 
+
+Upper Case : 65 - 'A' to 90 - 'Z' 
+Lower Case : 97 - 'a' to 122 - 'z'
+Digits : 48 - '0' to 57 - '9' 
+
+ASCII Range : 0 to 127 (128)
+
+122 : z
+100 : d
+110 : n
+32 :  (space)
+42 : * 
+
+
+
+int x = 3;
+switch(x)
+{
+	case 3 : 
+			printf("3 is not 8/3"); break;
+	default :
+			printf("This is 11 speaking person"); break;
+	case 1:	
+			printf("this is HENRY Creel"); break;
+	case 2 : 
+			printf("We dont give a saucer"); break;
+}
+
+
+
+
+
+int x = 6;
+
+here:
+	printf(" %d ",x);
+	x++;
+	if(x==10)
+		goto EXIT;
+goto here;
+
+EXIT:
+printf("EXIT PALACE");
+
+
+for(i=1 ; i<=5)  // 1 2 3 4 5 
+{
+	for(j =1 ; j<= 5)  // 1 2 3 4 5
+	{
+		print i;
+		if(j>2)
+			continue;
+		print j;
+	}
+	print newline
+}
+
+
+if the input is : 542 
+
+output should be : five hundred forty two
+
+multiples of 10's can be given a separate switch case 
+
+** Code can be written in separate functions for 
+	-> Thousands
+	-> Hundreds
+	-> Tens
+	-> Digits 
+
+
+
+
+

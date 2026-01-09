@@ -1,0 +1,63 @@
+#_Open all the links and use them...____.... FIND OUTTTT
+
+Instructions to use ✨: https://onlinegdb.com/oBfMOd0uB
+
+Video link 😏: https://tinyurl.com/gitam-video
+
+Website link💥 : https://sat.nxtagent.ai/auth/login
+
+Meet details 📚: https://onlinegdb.com/RpZ6rx_ZV
+
+Meet link🍅 : https://meet.google.com/gfa-bqup-jrb 
+
+
+
+
+
+
+
+
+
+
+
+
+
+input : 153 
+1^3 + 5^3 + 3^3 == 153 
+1+ 125 + 27 = 153 == 153??		It is Armstrong 
+
+input : 2475 
+2^4 + 4^4 + 7^4 + 5^4 == 2475 
+16+256+2401+625 = 3298 == 2475???? Not Armstrong 
+input : 1634 
+1^4 + 6^4 + 3^4 + 4^4 = 
+1+1296+81+256 = 1634 == 1634 ??? Armstrong 
+
+
+INput : 123 
+
+1^3 + 2^3 + 3^3 == 123 
+1+8+27 = 36 == 123??  			Not an Armstrong 
+
+int a = 8, b = 9, c = 7;   	// 15:37 06-01-2026  | 15:42 06-01-2026
+if( a&b || b|c && a^c)
+{
+	a = a*b + (b * a) + a;
+	b = b*a + (c * b) + b;
+	c = c*b + (a * c) + c;
+}
+else
+{
+	a = a*c + b^c + c-a;
+	b = b*a + c^a + a-b;
+	c = c*b + a^b + b-c;
+}
+
+
+
+
+
+
+
+
+

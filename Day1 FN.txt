@@ -1,0 +1,148 @@
+[ ] : Contains values of same type 
+{ } : Set of Statements
+( ) : Containing parameters / arguments 
+" " : Containing a set of individual characters
+< > : Contains a header file to be included in the program 
+
+
+
+
+
+
+
+
+Write a very goood program to add two integer values....
+
+
+int a = 7
+int b = 2
+
+int c = a - 1 * ( - b )  
+
+
+while(b)
+{
+	a++;
+	b--;
+} 	
+print a // stores sum in it 
+
+1. 
+int temp = a;
+a = b ;
+b = temp;
+
+2. 
+a = a + b;   // a = 9 
+b = a - b; 		// b = 9 - 2 = 7
+a = a - b;		// a = 9 - 7 = 2
+
+3. 
+a = a * b;  // a = 14 
+b = a / b;  // b = 7
+a = a / b;	 // a = 2
+
+
+4. 
+a = a ^ b;   // 111 ^ 010 = 101  
+b = a ^ b;  // 101 ^ 010 = 111 
+a = a ^ b;  // 101 ^ 111 = 010 
+
+print a,b    ::::::    2, 7
+||         |    
+
+
+5. 
+
+
+
+
+
+
+a = 3, b = 2 
+while(b)  // 2,4,0
+{
+	int carry = a & b; // 001 & 100 = 000 
+	a = a ^ b;  				// 001 ^ 100 = 101
+	b = carry << 1;     // 0 
+}	
+print a 
+
+
+
+
+7 & 5  				// 5
+18 | 13       	   // 29, 31,  
+14 || 3				// 13 
+13 && 2   		// 1
+13 && -13     // 1 
+12 || 0 				// 12 
+18 & 3				// 2, 
+14 && -3			// 1, 
+-69 && -69 		// 1 
+0 && -8				// 0
+-64 || -32			// 1, 
+
+
+Bitwise 
+
+1. Identify the operator
+2. Convert the values into Binary (Decimal to Binary)
+3. Perform the operation 
+4. Get the result in Binary
+5. Convert the result into the original format  (B to D)
+
+
+Shifting operations : 
+
+
+1. Left shift : << 	: Shifts bits in binary format to the left side by adding a zero on the right most side. 
+
+** It will multiply the value by 2, number of times mentioned.
+
+Ex : 5<<3 : 5*2 = 10*2 = 20*2 = 40 
+
+10 1000
+
+2. Right shift : >> :  Shifts bits in binary format to the right side by adding zero on the left most side 
+
+** Divides the value by 2, number of times mentioned.. 
+
+10>>3 = 1 
+
+0101
+0010
+0001
+
+
+Username : your_Roll_Number
+
+Password : Ccc@2026 
+
+Select : 05-01-26-Gitam-HYD-Pseudocode Assessment
+
+
+
+
+
+
+(condition)? block when con is true : when false ; 
+
+if (condition) 
+	block when con is true 
+else 
+	block when con is false 
+
+it is very simpul
+
+
+
+
+
+
+
+
+
+
+
+

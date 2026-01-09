@@ -1,0 +1,171 @@
+~55 -> -56 
+
+~(-100) -> +99
+
+
+
+
+
+int a = 30 
+
+a = a>>4;
+printf(" %d ", a);
+
+a = a<<4;
+printf(" %d ", a);
+
+
+
+
+
+
+
+
+Logical &&, ||, ! 
+
+
+
+strcmp("abc","abc"); ==> 0 
+
+Logical || 
+
+Z		 Z		 false
+Z  	 NZ 	 true
+NZ Z 		 true
+NZ NZ   true 
+
+
+
+
+
+
+
+
+ternary operator 
+
+(condition)? block when con is true : when false ; 
+
+if (condition) 
+	block when con is true 
+else 
+	block when con is false 
+
+it is very simpul
+
+if(a>b)
+{
+	if(a>c) 		printf(a);
+	else		printf(c);
+}
+else
+{
+	if(b>c) 		printf(b);
+	else 			printf(c);
+}
+
+
+(a>b) ? ( (a>c) ? a : c) : ( (b>c) ? b : c) ;
+
+
+int x = printf("GITAM Universe");  // 14
+int y = printf(" %d ",x);  							// 4 
+int z = printf(" %d ",y);							// 3 
+printf("%d",z);												// 3 
+
+
+
+
+int x = 300;
+int y = printf("%d",x);   //300
+printf("%d",y);
+
+
+
+
+
+
+
+
+int a = 1,2,3;
+printf("%d", a);   // 1 
+
+
+int b = (1,2,3);
+printf("%d", b)  // 3
+
+
+
+
+++
+--
+
+
+
+int x = 69;
+
+if(x--==69)						
+// in above line, the value remains same but in next line it gets updated
+	printf("%d",x--);			//68  
+
+// in the above line the value remains same as 68, but next line it'll be 67 
+printf("%d",x--);				//67
+
+
+
+
+
+
+
+
+for(int i=0; i<4;i++)
+{
+	if(i>0) printf(" ");
+	printf("%d",i);
+}
+
+0 1 2 3
+
+
+
+
+
+
+
+
+Input : 403159841
+
+4+0+3+1+5+9+8+4+1 = 35
+
+35 = 3+5 = 8
+
+Output : 8
+
+
+
+Feedback link😏🎀 : tinyurl.com/Gitam-abc 
+
+Your Sensei's Name is : Prudhvi (Prudvi in the list)
+
+Arigaaatooo Gozaimasuuu Minnaaa-saaan✨
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

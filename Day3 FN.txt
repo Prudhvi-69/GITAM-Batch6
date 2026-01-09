@@ -1,0 +1,315 @@
+Wifi for CRT Classes
+
+SSID : G-Placements
+Password : GITAM@CRT26
+
+
+
+
+
+
+
+int Arr = [10, 45 , 23, 69, 78, 63, 33];
+					 0    1    2     3    4    5    6
+
+printf(" %d ", Arr[)
+
+
+
+int Arr = [100, 'K' , 23.3, '7' , 78.8 , 'M' , ' '];
+
+printf(" %c ", Arr[0])   	// d 
+printf(" %d ", Arr[1]) 	// 75
+printf(" %d ", Arr[2])		// 23
+printf(" %d ", Arr[3])		// 55
+printf(" %d ", Arr[4])		// 78
+printf(" %d ", Arr[5])		// 77
+printf(" %d ", Arr[6])		// 32
+printf(" %d ",Arr[70]);  // 
+
+
+
+
+
+
+int n;
+scanf("%d",&n);
+int Arr[n];
+Arr[0] = 11;  // storing value at specific index 
+
+for(int i = 0; i < n ; i++)
+{
+	scanf("%d",&Arr[i]);  //taking input into full array
+}
+
+alternative way of taking input into the full Array
+
+for(int i =0 ; i<n ; scanf("%d",&Arr[i++]));
+
+// Takes input into the Array at every index by post incremeting
+
+
+for(int i = 0; i < n ; i++)
+{
+	printf("%d ",Arr[i]);  //displaying all values from the Array
+}
+
+alternative way of displaying all values from the Array
+
+for(int i =0 ; i<n ; printf("%d ",Arr[i++]));
+
+
+
+
+
+
+[12, 45, 78, 89, 56, 69, 23, 55];
+# Display negative values from the Array
+
+for(int i = 0; i < n ; i++)
+{
+	if(Arr[ i ] < 0)
+		printf("%d ",Arr[i]);  //displaying -ve values from the Array
+}
+
+[12, 45, 78, 89, 56, 69, 23, 55];
+# Searching an element in the Array with Linear Search 
+
+int search; 
+scanf("%d",&search);
+
+for(int i = 0; i < n ; i++)
+{
+	if(Arr[ i ] == search)
+		printf("%d ",Arr[i]);  //searching a desired value in the Array
+}
+
+
+
+
+
+
+
+
+
+
+
+size = 8; 
+
+[12, 45, 78, 89, 56, 69, 23, 55];
+del = 45;			#Deletion of element in the Array based on value
+for(int = 0; i<n ; i++)
+{
+	if(Arr[i] == del)  // finding 45 
+	{
+		for(int j = i ; j < n ; j++) 
+			Arr[j] = Arr[ j+1];				
+// shifting all elements from the del index till last index to the front 
+		break;
+	}		
+}
+
+for(int i=0;i<n-1;i++)			// Displaying values from the Array after ddeleting
+	printf("%d ",Arr[i]);
+
+
+[12, 45, 78, 89, 56, 69, 23, 55];
+del_Ind = 3;			#Deletion of element in the Array based on index
+for(int i = del_Ind; i < n ; i++) 
+		Arr[i] = Arr[ i+1];				
+// shifting all elements from the del index till last index to the front 
+		break;
+	}		
+}
+
+for(int i=0;i<n-1;i++)			// Displaying values from the Array after ddeleting
+	printf("%d ",Arr[i]);
+
+
+Array size is 4  : [ 12, 69, 58, 45]
+
+printf(" %d ",Arr);						// base address of the Array || index 0 add
+printf(" %d ",Arr[0]);					// value at 0
+printf(" %d ",Arr[3]);					// value at 3 
+printf(" %d ",&Arr[0]);				// address of 0th index
+printf(" %d ",&Arr[3]);				// address of 3rd index
+
+
+
+12	58	23	69	78	55	10
+
+&a = 102, &b = 305, &c = 301
+
+int a; 		printf("%d",a);		69
+a = 69;		printf("%d",&a);		102
+int *b;		printf("%d",b);		102
+b = &a;		printf("%d",&b);		305
+int **c;		printf("%d",*b);		69
+c= &b;		printf("%d",*a);		ERROR
+				printf("%d",c);		305
+				printf("%d",&c);		301
+				printf("%d",*c);		102	
+				printf("%d",**c);		69	
+
+int x = *b + 10     printf("%d",x);   // *b+10 = 69+10 = 79
+*b = *b + 12;		 printf("%d",*b);		 // 81   // When a value updated with pointer  
+						 printf("%d",a);		// 81 	 // pointer updating the original value also..
+
+
+
+int n;
+scanf("%d",&n);
+char str[n];
+#1st way of taking input into a string
+for(int i=0;i<n;i++)
+	scanf("%c",&str[i]);     // input of each character using loop
+
+#2nd way of taking input into a string
+scanf("%s",&str);  // input using %s and &str 
+
+#3rd way of taking input into a string 
+scanf("%s",str);		// input using %s and without & symbol  
+
+#4th way of taking input into a string 
+gets(str);					// input using gets built-in method for multiple words 
+
+#5th way of taking input into a string 
+scanf("%[^\n]s",str);   //input without gets() for multiple words 
+
+#6th way of taking input into a string 
+
+char str[ ] = "GITAM Universe"; // Compile time " " input into the string 
+
+char str[ ] = {'G', 'I', 'T', 'A', 'M'}; // Compile time ' ' input into the string
+
+int arr[ ] = {10,45,58,78,69};  // Compile time input
+int x = 69;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+You can start the assessment in the skillgrpah portal and finish it quickly so that i will give break faster today and making myself a kind person each day😉
+
+So will you make me kinder today or let me be the rude person as i was yesterday......😡
+
+
+
+
+
+
+
+int n, onesCount=0;
+scanf("%d",&n);
+int Arr[n];
+for(int i=0;i<n;i++){
+	scanf("%d",&Arr[i]));
+	if(Arr[i]==1)
+		onesCount++;   // 1 1 1 1 
+}
+for(int i=0;i<n;i++){
+	if(i<onesCount)   // 0 1 2 3 
+		Arr[i] = 1;			
+	else
+		Arr[i] = 0;
+}
+// Printing all values after doing the separation
+for(int i = 0; i<n; printf("%d ",Arr[i++]));
+
+
+
+
+
+
+
+
+
+
+
+Sample Input : [2 1 4 3 5] 
+
+Output1 : 1 2 3 4 5 
+
+Output2 : [1 2 3 4 5]
+
+
+
+
+
+
+String Input : "G3I4TA6M9"
+Output : 22 
+
+
+for(int i=0;i<n;i++)
+{
+		if( str[i] >= '0' && str[i] <= '9' )
+			printf("")
+
+
+
+
+
+
+
+
+Work after class : 
+
+Take a string input containing alpha numeric values in it.
+Consider all the numerical values in it and generate a number from the values that are present in the string in the reverse order.
+
+**Caution : Do not display the numerical values in the reverse order, you need to form the number into an integer variable.
+
+Ex: Input : G3I4T6A9M
+		Output : 							printf("Number is : %d ", number); // 3469
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+It is chimpul
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,227 @@
+
+String : G4I5T6A9M
+
+Output : 4569 (as a single variable value)
+
+Main Output : 9654 (Reverse) 
+
+
+
+
+423 : 
+
+423%10 = 3 
+423/10   = 42 
+
+
+
+
+
+int v = 0; 
+n = 753; 
+int r = 7%10 = 7 
+v = v * 10 + 3   // Number construction 
+					//		= 35*10 + 7 = 357
+n = 7/10 = 0 		// Number destruction 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+String : G4I5T6A9M
+
+Output : 4569 (as a single variable value)
+
+Main Output : 9654 (Reverse) 
+
+int n = 9;
+str = "G4I5T6A9M"
+int num = 0;
+for(int i=0;i<n;i++)
+{
+	if( str[i] >= '0' && str[i] <= '9' )
+	{
+		int digit = str[i] - 48; // 52-48 = 4
+		num = num * 10 + digit;   // 0*10+4 = 4 
+	}
+}
+printf(" Number in single variable : %d", num);
+	
+
+
+
+int n = 9;
+str = "G4I5T6A9M"
+int rev = 0;
+for(int i = n-1; i >= 0 ;i--)
+{
+	if( str[i] >= '0' && str[i] <= '9' )
+	{
+		int digit = str[i] - 48; // 54-48 = 6
+		rev = rev * 10 + digit;   // 0*10+9 = 9*10+6 = 96 
+	}
+}
+printf(" Reverse number in single variable : %d", rev);
+	
+
+
+int n = 9;
+str = "G4I5T6A9M"
+int num = 0;
+for(int i = 0; i < n ;i++)   // Forming the number first 
+{
+	if( str[i] >= '0' && str[i] <= '9' )
+	{
+		int digit = str[i] - 48; // 52-48 = 4
+		num = num * 10 + digit;   // 0*10+4 = 4  
+	}
+}
+int reverse = 0;
+while(num)   // 4569, 456, 45, 4, 0   //Creating the reverse number from number
+{
+	int last = num%10;  // 9 , 6, 5, 4
+	reverse = reverse * 10 + last;  //0*10+9=9*10+6=9654 
+	num = num/10;   //456, 45, 4, 0
+}
+printf("Reverse number formed with the digits in String : %d", reverse);
+
+
+
+
+int row, col;
+scanf("%d%d",&row,&col);
+int Arr[row][col];
+for(int i = 0; i < row ; i++)
+{
+	for(int j = 0; j < col ; j++)
+	{
+		scanf("%d",&Arr[ i ][ j ]);
+	}
+}
+
+Row Major : Storing/Accessing values in a 2-D array based on row values, i.e., accessing all elements in first row first, after all values are finished, traversing back to next row and all column values in it.
+
+
+
+
+
+
+
+//Adding two two-dimensional arrays and storing in a resultant Array
+int row, col;
+scanf("%d%d",&row,&col);
+int Arr1[row][col], Arr2[row][col], Res[row][col];
+for(int i = 0; i < row ; i++){
+	for(int j = 0; j < col ; j++){
+		scanf("%d",&Arr1[ i ][ j ]);
+		scanf("%d",&Arr2[ i ][ j ]);
+	}
+}
+for(int i = 0; i < row ; i++)
+	for(int j = 0; j < col ; j++)
+		Res[i][j] = Arr1[i][j] + Arr2[i][j];
+
+//Displaying Array values in Row Major 
+for(int i = 0; i < row ; i++)
+{	
+	for(int j = 0; j < col ; j++)
+		printf("%d ",Res[i][j]);
+	printf("\n");
+}
+//Displaying Array values in Column Major 
+for(int i = 0; i < col ; i++)
+{
+	for(int j = 0; j < row ; j++)
+		printf("%d ",Res[i][j]);    
+	printf(''\n'');
+}
+
+
+
+
+
+
+#Taking input into a 3-Dimensional Array.....😏
+for(int i = 0; i < tab ; i++)   // referring to the index of table 
+{
+	for(int j = 0; j < row ; j++)   // referring to the index of row
+	{
+		for(int k = 0; k < col ; k++)	// referring to the index of column
+		{
+			scanf("%d",&Arr[i][j][k]); // Accessing a table's column in a row.
+		}
+	}
+}
+
+
+
+
+
+
+//Printing the lower right right-angled triangle
+for( int i =0; i<row ; i++)
+{
+	for(int j=0; j<col ; j++)
+	{
+			if(j<=i)
+				continue;
+			else
+				Arr[i][j] = 0;
+	}
+	printf("\n");
+}
+1 	0 	0 	0
+5 	6 	0 	0
+9 10 11 	0
+13 14 15 16
+
+
+
+//Printing the lower right right-angled triangle
+for( int i =0; i<row ; i++)
+{
+	for(int j=0; j<col ; j++)
+	{
+			if(j<=i)
+				printf("%d ",Arr[i][j]);
+	}
+	printf("\n");
+}
+
+1 
+5 6
+9 10 11
+13 14 15 16 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
